@@ -1,0 +1,88 @@
+[
+    {
+        "id": "9c2330b4-dd1b-4c21-856a-241208ecde87",
+        "scriptName": "User spaces",
+        "findRegex": "/ /g",
+        "replaceString": " ",
+        "trimStrings": [],
+        "placement": [
+            1
+        ],
+        "disabled": true,
+        "markdownOnly": false,
+        "promptOnly": true,
+        "runOnEdit": false,
+        "substituteRegex": 0,
+        "minDepth": null,
+        "maxDepth": null
+    },
+    {
+        "id": "12b9c865-1024-48c7-bea9-ee5a7c8a714e",
+        "scriptName": "Hide spaces (alter prompt)",
+        "findRegex": "/ /g",
+        "replaceString": "",
+        "trimStrings": [],
+        "placement": [
+            2
+        ],
+        "disabled": true,
+        "markdownOnly": false,
+        "promptOnly": true,
+        "runOnEdit": false,
+        "substituteRegex": 0,
+        "minDepth": null,
+        "maxDepth": null
+    },
+    {
+        "id": "aea31efa-149e-45cf-bb31-a6d93139b88e",
+        "scriptName": "Hide spaces",
+        "findRegex": "/ /g",
+        "replaceString": " ",
+        "trimStrings": [],
+        "placement": [
+            1,
+            2
+        ],
+        "disabled": true,
+        "markdownOnly": true,
+        "promptOnly": false,
+        "runOnEdit": false,
+        "substituteRegex": 2,
+        "minDepth": null,
+        "maxDepth": null
+    },
+    {
+        "id": "ad0e8429-f2fc-41dd-ad82-83901a83494f",
+        "scriptName": "Hide html",
+        "findRegex": "/<details>[\\s\\S]*</details>/g",
+        "replaceString": "",
+        "trimStrings": [],
+        "placement": [
+            2
+        ],
+        "disabled": false,
+        "markdownOnly": false,
+        "promptOnly": true,
+        "runOnEdit": false,
+        "substituteRegex": 0,
+        "minDepth": 5,
+        "maxDepth": null
+    },
+    {
+        "id": "248d353c-52a7-4f08-b694-8fe4737f86be",
+        "scriptName": "Hide date/time",
+        "findRegex": "/\\*\\*[^*]*•[^*]*\\*\\*/g",
+        "replaceString": "",
+        "trimStrings": [],
+        "placement": [
+            2
+        ],
+        "disabled": false,
+        "markdownOnly": false,
+        "promptOnly": true,
+        "runOnEdit": false,
+        "substituteRegex": 0,
+        "minDepth": 5,
+        "maxDepth": null
+    }
+]
